@@ -1,0 +1,14 @@
+# Ignore python cache
+__pycache__/
+*.pyc
+
+# Ignore heavy training outputs (The ones that caused errors before)
+output_language_adapter/
+output_task_adapter/
+final_hindi_adapter/
+final_sentiment_adapter/
+output_unknown_lang/
+final_my_unknown_lang/
+
+# Ignore Mac system files
+.DS_Store
